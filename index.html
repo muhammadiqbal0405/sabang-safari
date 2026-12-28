@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabang Safari Tour & Travel</title>
+    <meta name="description" content="Eksplorasi alam Sabang dan petualangan laut bersama Sabang Safari Tour & Travel. Layanan paddle board, hunting dolphin, speedboat, dan penginapan.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Icons (Lucide via CDN for simple SVGs) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="Sabang Safari Logo" class="logo-img">
+                <span class="logo-text">Sabang Safari</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang Kami</a>
+                <a href="#services">Layanan</a>
+                <a href="#gallery">Galeri</a>
+                <a href="#testimonials">Testimoni</a>
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary nav-cta">Pesan Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">Petualangan Laut & Eksplorasi Alam</span>
+            <h1 class="hero-title">Temukan Pesona Tersembunyi Sabang</h1>
+            <p class="hero-subtitle">Mulai dari Paddle Board, Hunting Dolphin, hingga Speedboat Foto. Rasakan pengalaman wisata terbaik bersama Sabang Safari Tour & Travel.</p>
+            <div class="hero-actions">
+                <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary btn-lg">Booking Sekarang <i data-lucide="arrow-right"></i></a>
+                <a href="#services" class="btn btn-secondary btn-lg">Lihat Paket</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="assets/images/logo.png" alt="Tentang Sabang Safari" class="about-img shadow-lg">
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">Kenapa Memilih Sabang Safari?</h2>
+                <div class="title-underline"></div>
+                <p>Sabang Safari Tour & Travel adalah agen wisata lokal terpercaya yang berdedikasi untuk memberikan pengalaman liburan tak terlupakan di ujung barat Indonesia.</p>
+                <p>Dengan tim yang profesional dan mengenal betul perairan serta daratan Sabang, kami siap membawa Anda mengeksplorasi keindahan alam yang sesungguhnya. Kami menyediakan layanan lengkap, mulai dari aktivitas laut hingga penginapan yang nyaman.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+                        <div>
+                            <h4 class="feature-title">Aman & Terpercaya</h4>
+                            <p class="feature-desc">Pemandu lokal berpengalaman dan bersertifikat.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i data-lucide="map"></i></div>
+                        <div>
+                            <h4 class="feature-title">Eksplorasi Maksimal</h4>
+                            <p class="feature-desc">Rute eksklusif yang jarang dikunjungi turis biasa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services bg-light">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">Paket Wisata & Layanan</span>
+                <h2 class="section-title">Pilih Petualanganmu</h2>
+                <div class="title-underline mx-auto"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/images/paddle_board.png" alt="Paddle Board">
+                        <div class="card-price">Rp 150k<span>/org</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Paddle Board</h3>
+                        <p class="card-desc">Nikmati ketenangan laut Sabang sambil mendayung santai. Cocok untuk pemula dan profesional.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Sabang%20Safari,%20saya%20tertarik%20dengan%20paket%20Paddle%20Board" target="_blank" class="btn btn-outline btn-full">Pesan <i data-lucide="send"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/images/dolphin.png" alt="Hunting Dolphin">
+                        <div class="card-price">Rp 350k<span>/org</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Hunting Dolphin</h3>
+                        <p class="card-desc">Saksikan lumba-lumba melompat bebas di habitat aslinya. Pengalaman pagi hari yang magis.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Sabang%20Safari,%20saya%20tertarik%20dengan%20paket%20Hunting%20Dolphin" target="_blank" class="btn btn-outline btn-full">Pesan <i data-lucide="send"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/images/speedboat.png" alt="Speedboat Foto">
+                        <div class="card-price">Rp 500k<span>/jam</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Speedboat Foto</h3>
+                        <p class="card-desc">Sewa speedboat premium untuk berkeliling pulau dan sesi foto eksklusif dengan latar memukau.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Sabang%20Safari,%20saya%20tertarik%20dengan%20Speedboat%20Foto" target="_blank" class="btn btn-outline btn-full">Pesan <i data-lucide="send"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/images/logo.png" alt="Rental Kendaraan">
+                        <div class="card-price">Rp 100k<span>/hari</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Rental Kendaraan</h3>
+                        <p class="card-desc">Sewa motor atau mobil untuk menjelajahi keindahan daratan Sabang dengan bebas.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Sabang%20Safari,%20saya%20tertarik%20dengan%20Rental%20Kendaraan" target="_blank" class="btn btn-outline btn-full">Pesan <i data-lucide="send"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/images/homestay.png" alt="Penginapan">
+                        <div class="card-price">Rp 400k<span>/malam</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Penginapan (Posa Homestay)</h3>
+                        <p class="card-desc">Istirahat dengan nyaman di homestay mitra kami yang asri dan dekat dengan pantai.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Sabang%20Safari,%20saya%20tertarik%20dengan%20Penginapan" target="_blank" class="btn btn-outline btn-full">Pesan <i data-lucide="send"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">Momen Terindah</span>
+                <h2 class="section-title">Galeri Wisata</h2>
+                <div class="title-underline mx-auto"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="assets/images/paddle_board.png" alt="Gallery"></div>
+                <div class="gallery-item"><img src="assets/images/dolphin.png" alt="Gallery"></div>
+                <div class="gallery-item"><img src="assets/images/speedboat.png" alt="Gallery"></div>
+                <div class="gallery-item"><img src="assets/images/homestay.png" alt="Gallery"></div>
+                <div class="gallery-item"><img src="assets/images/hero.png" alt="Gallery"></div>
+            </div>
+            
+            <div class="center mt-4">
+                <a href="https://instagram.com/sabangsafari" target="_blank" class="btn btn-outline"><i data-lucide="instagram"></i> Lihat Lebih Banyak di Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials bg-light">
+        <div class="container">
+            <div class="section-header center">
+                <span class="subtitle">Kata Mereka</span>
+                <h2 class="section-title">Apa Kata Pelanggan?</h2>
+                <div class="title-underline mx-auto"></div>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                    </div>
+                    <p class="review-text">"Pengalaman hunting dolphin yang luar biasa! Pemandunya sangat ramah dan kami berhasil melihat banyak lumba-lumba pagi itu."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div>
+                            <h5 class="reviewer-name">Andi Setiawan</h5>
+                            <span class="reviewer-date">Bulan lalu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                    </div>
+                    <p class="review-text">"Sewa paddle board di sini sangat recommended. Alatnya bagus dan harganya bersahabat. Vibes Sabang benar-benar terasa."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">B</div>
+                        <div>
+                            <h5 class="reviewer-name">Bunga Lestari</h5>
+                            <span class="reviewer-date">2 bulan lalu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Hubungi Kami</h2>
+                    <div class="title-underline"></div>
+                    <p class="mb-4">Siap untuk petualangan Anda selanjutnya? Hubungi kami untuk reservasi atau pertanyaan lebih lanjut.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon-circle"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Sabang, Pulau Weh, Aceh, Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-circle"><i data-lucide="phone"></i></div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-circle"><i data-lucide="instagram"></i></div>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p><a href="https://instagram.com/sabangsafari">@sabangsafari</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links mt-4">
+                        <a href="#" class="social-link" title="Linktree"><i data-lucide="link"></i> Linktree</a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <!-- Google Maps Iframe placeholder -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127116.3262709117!2d95.2346067035122!3d5.826270392330664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304030d32bbd716f%3A0xc3f98c69d80c353b!2sSabang%2C%20Kota%20Sabang%2C%20Aceh!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Sabang Safari</h3>
+                <p>Jelajahi keindahan tersembunyi Pulau Weh bersama agen travel lokal terpercaya. Menyediakan pengalaman laut yang tak terlupakan.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#gallery">Galeri</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Jam Operasional</h4>
+                <ul>
+                    <li>Senin - Minggu</li>
+                    <li>08:00 - 18:00 WIB</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 Sabang Safari Tour & Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/6281234567890" target="_blank" class="floating-wa" title="Chat WhatsApp">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
